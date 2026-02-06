@@ -14,7 +14,7 @@
 <p align="center">
   
   <a href="https://www.facebook.com/share/1C1MZ7Hfxg/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="40" height="40"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="100" height="80"/>
   </a>
 </p>
 
