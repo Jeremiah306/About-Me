@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOG IN FORM</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<style>
+    body {
+    background-image: url("https://i.pinimg.com/736x/c6/13/56/c61356c5d85d1bbba73e82a5b34801a1.jpg");
+    background-size: auto;
+    padding: 0;
+    background-attachment: fixed;
+    
+}
+</style>
+<body>
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        
+        <form action="#" method="post" autocomplete="on" target="_self">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="18" max="100" value="25">
+            </fieldset>
+            
+            
+            <fieldset>
+                <legend>Account Details</legend>
+                
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Choose username" required>
+                
+                <label for="pwd">Password:</label>
+                <input type="password" id="pwd" name="pwd" placeholder="Enter password" required maxlength="20">
+                
+                <label for="readonly-field">User ID (readonly):</label>
+                <input type="text" id="readonly-field" name="userid" value="USER123" readonly>
+            </fieldset>
+            
+            
+            <fieldset>
+                <legend>Preferences</legend>
+                
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="male" checked>
+                    <label for="male">Male</label>
+                    
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </div>
+                
+                <label>Newsletter:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                    <label for="newsletter">Subscribe to newsletter</label>
+                </div>
+                
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value="">Select country</option>
+                    <option value="us">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="ca">Canada</option>
+                </select>
+                
+                <label for="favcolor">Favorite Color:</label>
+                <input type="color" id="favcolor" name="favcolor" value="#3498db">
+                
+                <label for="volume">Volume Level:</label>
+                <input type="range" id="volume" name="volume" min="0" max="100" value="50">
+            </fieldset>
+            
+            
+            <fieldset>
+                <legend>Feedback</legend>
+                
+                <label for="birthdate">Birth Date:</label>
+                <input type="date" id="birthdate" name="birthdate">
+                
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" placeholder="Your comments..."></textarea>
+            </fieldset>
+            
+        
+            <fieldset>
+                <legend>File Upload</legend>
+                
+                <label for="fileupload">Upload File:</label>
+                <input type="file" id="fileupload" name="fileupload">
+                
+                <label for="disabled-field">Disabled Field:</label>
+                <input type="text" id="disabled-field" name="disabled" value="Cannot edit this" disabled>
+            </fieldset>
+            
+            
+            <div class="button-group">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+                <button type="button">Cancel</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
